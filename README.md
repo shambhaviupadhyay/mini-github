@@ -73,14 +73,3 @@ spring.datasource.username=root
 spring.datasource.password=yourpassword
 ```
 
-## Security notes
-Set a real secret before deploying: `JWT_SECRET=<32+ random characters>`.
-
-## Ideas to extend
-Stars and forks, branches, pull requests, markdown rendering for README files, file upload, unit and integration tests, Docker Compose.
-
-## Resume bullets
-- Built a full-stack GitHub-style platform (Spring Boot, React, MySQL/H2) where users create public/private repositories, manage files and view per-change commit history.
-- Implemented stateless JWT authentication with Spring Security, BCrypt password hashing and owner-based authorization on a REST API of 11 endpoints.
-- Designed a layered architecture (controller, service, repository, DTOs) with bean validation and centralized error handling.
-- Developed a React SPA with protected routing, an Axios interceptor for token handling, a code viewer and an in-browser file editor.
